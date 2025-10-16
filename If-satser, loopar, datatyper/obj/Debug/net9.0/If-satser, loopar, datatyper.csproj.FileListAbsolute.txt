@@ -1,0 +1,14 @@
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\bin\Debug\net9.0\If-satser, loopar, datatyper.exe
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\bin\Debug\net9.0\If-satser, loopar, datatyper.deps.json
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\bin\Debug\net9.0\If-satser, loopar, datatyper.runtimeconfig.json
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\bin\Debug\net9.0\If-satser, loopar, datatyper.dll
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\bin\Debug\net9.0\If-satser, loopar, datatyper.pdb
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.AssemblyInfoInputs.cache
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.AssemblyInfo.cs
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.csproj.CoreCompileInputs.cache
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.dll
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\refint\If-satser, loopar, datatyper.dll
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.pdb
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\If-satser, loopar, datatyper.genruntimeconfig.cache
+C:\Users\Kevin\OneDrive - Academedia\Documents\Programmering 1 prövning\If-satser, loopar, datatyper\obj\Debug\net9.0\ref\If-satser, loopar, datatyper.dll
