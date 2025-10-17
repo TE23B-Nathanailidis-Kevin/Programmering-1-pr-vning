@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("If-satser, loopar, datatyper")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0f313f945da6a40c671a98cec416d2150b4c112a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+341437752a27ef8a1d41f40438a1fe67ec722dd1")]
 [assembly: System.Reflection.AssemblyProductAttribute("If-satser, loopar, datatyper")]
 [assembly: System.Reflection.AssemblyTitleAttribute("If-satser, loopar, datatyper")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
