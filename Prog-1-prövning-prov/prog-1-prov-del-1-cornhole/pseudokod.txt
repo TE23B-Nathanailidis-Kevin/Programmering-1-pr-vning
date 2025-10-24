@@ -1,0 +1,8 @@
+hur många påsar ska kastas? [Minst 1]
+Minst en påse ska kastas
+Om man inte skriver siffra = Du måste skriva en siffra (Loopen startar om)
+Om man skriver ett negativt tal = Antalet måste vara mer än 0 (Loopen startar om)
+t.ex 3 påsar kastas kommer det poäng per kast 
+till exempel påse 1: 3 poäng osv
+Summan adderas i slutet
+tryck enter för att avsluta

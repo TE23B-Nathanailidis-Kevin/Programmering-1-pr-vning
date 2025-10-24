@@ -39,22 +39,22 @@
 // }
 
 
-// for (int i = 0; i < 5; i++)
-// {
-//     Console.WriteLine("Skriv ett tal");
-//     string stal = Console.ReadLine();
-//     int tal;
-//     bool lyckad = int.TryParse(stal, out tal);
+for (int i = 0; i < 5; i++)
+{
+    Console.WriteLine("Skriv ett tal");
+    string stal = Console.ReadLine();
+    int tal;
+    bool lyckad = int.TryParse(stal, out tal);
 
-//     if (lyckad)
-//     {
-//         if (tal > 5)
-//         {
-//             Console.WriteLine("Högre än fem!");
-//         }
+    if (lyckad)
+    {
+        if (tal > 5)
+        {
+            Console.WriteLine("Högre än fem!");
+        }
 
-//     }
-// }
+    }
+}
 
 
 
