@@ -34,7 +34,7 @@ for (int i = 0; i < antal; i++)
     Console.WriteLine("Tryck enter för att avsluta");
 if (antal < 0)
 {
-    Console.WriteLine("Måste vara ett nummer");
+    Console.WriteLine("Måste vara ett nummeru");
 }
 
 
